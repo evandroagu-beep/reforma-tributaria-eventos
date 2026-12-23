@@ -1,0 +1,12 @@
+{
+  "name": "reforma-tributaria-eventos",
+  "owner": { "name": "Consultor de eventos" },
+  "metadata": { "description": "Orientação sobre a reforma tributária para gestores de eventos" },
+  "plugins": [
+    {
+      "name": "consultor-eventos",
+      "source": "./plugins/consultor-eventos",
+      "description": "Explica, em linguagem simples, como a reforma tributária afeta a contratação de fornecedores e agências de eventos."
+    }
+  ]
+}
