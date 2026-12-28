@@ -1,6 +1,6 @@
 # Guia por tipo de contratação
 
-Supõe empresa contratante no regime regular e cobrança já iniciada (1º/03/2027). Antes disso, valem os tributos atuais.
+Supõe empresa contratante no regime regular e cobrança já iniciada (1º/03/2027). Antes disso, valem os tributos atuais, e CBS e IBS aparecem na nota só como teste, sem cobrança.
 
 | Contratação | Sinal de crédito | Por quê | Regras |
 |---|---|---|---|
@@ -25,9 +25,11 @@ Supõe empresa contratante no regime regular e cobrança já iniciada (1º/03/20
 3. Vocês aplicam alguma redução de alíquota? Com qual base legal e código na nota?
 4. A nota vai separar os itens e destacar CBS e IBS?
 5. O preço muda se a data de início da cobrança ou a alíquota mudar?
+6. A partir de março, vocês recolhem a CBS e o IBS da nota ou a nossa empresa pode recolher direto? (R2: leve a resposta ao fiscal)
 
 ## Montadora de estande
 - A nota separa projeto, montagem, locação de móveis e equipamentos e venda de materiais?
+- Se houver locação de móveis e equipamentos: a nota eletrônica com CBS e IBS passa a ser obrigatória nesse item em 1º/03/2027. [F20]
 - A montadora subcontrata? Quem responde pela nota final?
 - Se aplicar redução por ser feira de negócios, peça a justificativa por escrito e leve ao fiscal.
 - Muitas feiras no ano: peça o mesmo formato de proposta a todas as montadoras para poder comparar.
@@ -44,7 +46,7 @@ Supõe empresa contratante no regime regular e cobrança já iniciada (1º/03/20
 - INSS, ISS e riscos trabalhistas continuam e estão fora desta base. Envolver fiscal e RH.
 
 ## Máquina de café
-- Peça valores separados de aluguel, manutenção e insumos.
+- Peça valores separados de aluguel, manutenção e insumos. O aluguel de equipamento passa a exigir nota eletrônica com CBS e IBS em 1º/03/2027. [F20]
 - Onde é usada: no escritório, para empregados durante a jornada, ou em estande e evento, para visitantes? A exceção para alimentação de empregados cobre só o primeiro caso (R10). O segundo precisa ser confirmado.
 
 ## Convenção com agência
@@ -64,5 +66,6 @@ Supõe empresa contratante no regime regular e cobrança já iniciada (1º/03/20
 - [ ] Preço com CBS e IBS separados.
 - [ ] Itens separados na proposta e na nota.
 - [ ] Quem emite cada nota e em nome de quem.
+- [ ] Com o fiscal: como a empresa vai comprovar o imposto pago para usar o crédito a partir de março (R2).
 - [ ] Cláusula sobre mudança de tributos, revisada pelo jurídico.
 - [ ] Pontos "depende" enviados ao fiscal ou tributarista.
