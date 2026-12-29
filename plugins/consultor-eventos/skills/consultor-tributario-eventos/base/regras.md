@@ -2,6 +2,7 @@
 
 Grau de certeza:
 - **Texto oficial:** artigo lido em publicação oficial da LC 214/2025.
+- **Orientação oficial:** comunicado ou página da Receita Federal ou do Comitê Gestor do IBS, não a lei.
 - **Fonte especializada:** conferido em artigos de especialistas, não no texto oficial.
 - **Em discussão:** a regra existe, mas a aplicação ao caso é incerta.
 
@@ -11,7 +12,9 @@ Empresa no regime regular pode descontar do que deve a CBS e o IBS cobrados nas 
 ## R2. Quando o crédito pode ser usado
 A regra geral exige que o imposto da compra tenha sido pago. Essa exigência fica dispensada enquanto não for implantado nem o pagamento dividido (split payment) nem o recolhimento feito pelo comprador. Nesse período, basta o imposto estar corretamente destacado na nota. (Arts. 47 e 48. Texto oficial) [F6]
 
-Se um dos dois começar a funcionar, a dispensa pode acabar para todas as compras. (Em discussão: acompanhar)
+**Atenção a partir de 1º/03/2027.** O sistema para o comprador recolher ele mesmo o imposto da compra (chamado RAD) já foi disponibilizado para testes e integração. A Receita e o Comitê Gestor recomendam usá-lo a partir dessa data a quem vai aproveitar crédito, até o split payment funcionar por completo. (Orientação oficial) [F19, F21]
+
+Se o RAD for considerado implantado, a dispensa pode acabar para todas as compras. O crédito passaria a depender de o fornecedor pagar o imposto ou de a empresa contratante recolher. A Receita não disse isso de forma expressa. (Em discussão) [F22] Pergunte ao fiscal como a empresa vai fazer.
 
 Consequência: nota errada pode travar o crédito.
 
@@ -74,7 +77,7 @@ O imposto é devido em cada parcela paga antes do serviço, com acerto na entreg
 Organização e administração de feiras, congressos e eventos: vale o local do evento. (Art. 11. Texto oficial) [F6]
 
 ## R14. Retenções
-A retenção de PIS e Cofins em serviços acaba junto com esses tributos; a de CSLL continua. Com o adiamento, confirmar a data. (Fonte especializada) [F15] INSS, IRRF e ISS têm regras próprias, fora desta base.
+A retenção de PIS e Cofins em serviços acaba junto com esses tributos; a de CSLL continua. (Fonte especializada) [F15] PIS e Cofins seguem até 28/02/2027 com as mesmas obrigações de hoje. (Orientação oficial) [F19] Isso indica que a retenção também segue até lá, mas confirme com o fiscal a data que vale para cada pagamento. (Em discussão) INSS, IRRF e ISS têm regras próprias, fora desta base.
 
 ## R15. Passagem aérea para eventos
 A partir de 2027, não há crédito na passagem de empresa aérea enquadrada como transporte aéreo regional, que tem alíquota reduzida em 40%. A lista dessas empresas ainda será publicada. Nas demais, a regra geral permite crédito. (Lei Complementar 242/2026, arts. 284 e 287 da LC 214. Texto oficial) [F18]
